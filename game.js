@@ -1,95 +1,95 @@
 // Lista das 7 cobrancas de penalti (dificuldade aumentando aos poucos)
 const desafiosDeChute = [
   {
-    nivel: "Cobrança 1 • Nível Fácil",
-    pergunta: "Adolfo quer bater um chute colocado e com muita precisão no canto, sem arriscar mandar para fora. Qual parte do pé ele deve usar?",
+    nivel: "Cobranca 1 - Nivel Facil",
+    pergunta: "Adolfo quer bater um chute colocado e com muita precisao no canto, sem arriscar mandar para fora. Qual parte do pe ele deve usar?",
     opcoes: [
-      "A parte interna (de dentro) do pé, abrindo bem o tornozelo",
-      "A ponta do dedão (bico), para a bola ir girando",
+      "A parte interna (de dentro) do pe, abrindo bem o tornozelo",
+      "A ponta do dedao (bico), para a bola ir girando",
       "O calcanhar, virando de costas para o gol"
     ],
     correta: 0,
     direcaoGol: "esquerda",
-    explicacaoAcerto: "Na gaveta! A parte interna do pé tem uma área maior de contato com a bola, garantindo controle e precisão no canto.",
-    explicacaoErro: "Quase! Chutar de bico ou calcanhar tira o controle da direção. Para ter precisão no pênalti, use a parte interna (de dentro) do pé."
+    explicacaoAcerto: "Na gaveta! A parte interna do pe tem uma area maior de contato com a bola, garantindo controle e precisao no canto.",
+    explicacaoErro: "Quase! Chutar de bico ou calcanhar tira o controle da direcao. Para ter precisao no penalti, use a parte interna (de dentro) do pe."
   },
   {
-    nivel: "Cobrança 2 • Nível Fácil",
-    pergunta: "Antes de tocar na bola, onde Adolfo deve pisar com o pé de apoio (o pé que não vai chutar)?",
+    nivel: "Cobranca 2 - Nivel Facil",
+    pergunta: "Antes de tocar na bola, onde Adolfo deve pisar com o pe de apoio (o pe que nao vai chutar)?",
     opcoes: [
-      "Bem atrás da bola, apontando para a arquibancada",
-      "Ao lado da bola, com a ponta do pé apontada na direção do gol",
+      "Bem atras da bola, apontando para a arquibancada",
+      "Ao lado da bola, com a ponta do pe apontada na direcao do gol",
       "Em cima da bola para ganhar impulso"
     ],
     correta: 1,
     direcaoGol: "direita",
-    explicacaoAcerto: "Golaço! O pé de apoio funciona como uma mira: colocá-lo firme ao lado da bola e apontado para o alvo dá equilíbrio e direção.",
-    explicacaoErro: "A bola subiu demais! Se o pé de apoio ficar muito atrás da bola, o corpo inclina para trás e o chute vai por cima do travessão."
+    explicacaoAcerto: "Golaco! O pe de apoio funciona como uma mira: coloca-lo firme ao lado da bola e apontado para o alvo da equilibrio e direcao.",
+    explicacaoErro: "A bola subiu demais! Se o pe de apoio ficar muito atras da bola, o corpo inclina para tras e o chute vai por cima do travessao."
   },
   {
-    nivel: "Cobrança 3 • Nível Médio",
-    pergunta: "O goleiro é muito alto e chega rápido nos cantos. Adolfo decide bater um chute forte e firme. Qual parte do pé dá mais potência?",
+    nivel: "Cobranca 3 - Nivel Medio",
+    pergunta: "O goleiro e muito alto e chega rapido nos cantos. Adolfo decide bater um chute forte e firme. Qual parte do pe da mais potencia?",
     opcoes: [
       "A sola da chuteira, empurrando a bola",
-      "O peito do pé (região do cadarço), mantendo o tornozelo firme",
+      "O peito do pe (regiao do cadarco), mantendo o tornozelo firme",
       "A parte de fora do mindinho, bem devagar"
     ],
     correta: 1,
     direcaoGol: "esquerda",
-    explicacaoAcerto: "Bomba no ângulo! O peito do pé (onde fica o cadarço) transfere toda a força da perna para o centro da bola com velocidade.",
-    explicacaoErro: "Faltou força e o goleiro chegou! Para bater firme e potente, usamos o peito do pé (região do cadarço) com o tornozelo travado."
+    explicacaoAcerto: "Bomba no angulo! O peito do pe (onde fica o cadarco) transfere toda a forca da perna para o centro da bola com velocidade.",
+    explicacaoErro: "Faltou forca e o goleiro chegou! Para bater firme e potente, usamos o peito do pe (regiao do cadarco) com o tornozelo travado."
   },
   {
-    nivel: "Cobrança 4 • Nível Médio",
-    pergunta: "Para a bola não subir e ir por cima do travessão na hora de um chute forte, como deve ficar o tronco (o corpo) de Adolfo?",
+    nivel: "Cobranca 4 - Nivel Medio",
+    pergunta: "Para a bola nao subir e ir por cima do travessao na hora de um chute forte, como deve ficar o tronco (o corpo) de Adolfo?",
     opcoes: [
-      "Inclinado para trás, olhando para o céu",
-      "Totalmente reto e duro, sem mexer os braços",
+      "Inclinado para tras, olhando para o ceu",
+      "Totalmente reto e duro, sem mexer os bracos",
       "Levemente inclinado para frente, sobre a bola no momento do impacto"
     ],
     correta: 2,
     direcaoGol: "direita",
-    explicacaoAcerto: "Perfeito! Inclinar o tronco levemente para frente mantém o centro de gravidade sobre a bola, evitando que ela suba demais.",
-    explicacaoErro: "Isolou a bola! Quando jogamos o tronco para trás na hora do chute, o pé pega embaixo da bola e ela sobe por cima do gol."
+    explicacaoAcerto: "Perfeito! Inclinar o tronco levemente para frente mantem o centro de gravidade sobre a bola, evitando que ela suba demais.",
+    explicacaoErro: "Isolou a bola! Quando jogamos o tronco para tras na hora do chute, o pe pega embaixo da bola e ela sobe por cima do gol."
   },
   {
-    nivel: "Cobrança 5 • Nível Médio",
-    pergunta: "O que Adolfo deve fazer com os braços durante a corrida e o momento do chute para não perder o equilíbrio?",
+    nivel: "Cobranca 5 - Nivel Medio",
+    pergunta: "O que Adolfo deve fazer com os bracos durante a corrida e o momento do chute para nao perder o equilibrio?",
     opcoes: [
-      "Deixar os braços abertos e ativos para equilibrar o giro do quadril",
-      "Colar os dois braços junto ao corpo como um soldado",
-      "Colocar as mãos na cintura para parecer tranquilo"
+      "Deixar os bracos abertos e ativos para equilibrar o giro do quadril",
+      "Colar os dois bracos junto ao corpo como um soldado",
+      "Colocar as maos na cintura para parecer tranquilo"
     ],
     correta: 0,
     direcaoGol: "esquerda",
-    explicacaoAcerto: "Isso aí! Na Educação Física, chamamos isso de coordenação motora: os braços abertos equilibram a rotação do tronco e da perna.",
-    explicacaoErro: "Sem usar os braços, o corpo perde estabilidade na hora da passada e o chute sai mascado! Os braços ajudam no equilíbrio."
+    explicacaoAcerto: "Isso ai! Na Educacao Fisica, chamamos isso de coordenacao motora: os bracos abertos equilibram a rotacao do tronco e da perna.",
+    explicacaoErro: "Sem usar os bracos, o corpo perde estabilidade na hora da passada e o chute sai mascado! Os bracos ajudam no equilibrio."
   },
   {
-    nivel: "Cobrança 6 • Nível Difícil",
-    pergunta: "O goleiro está tentando adivinhar o lado antes da batida. Qual é o jeito mais seguro de Adolfo enganá-lo sem errar o alvo?",
+    nivel: "Cobranca 6 - Nivel Dificil",
+    pergunta: "O goleiro esta tentando adivinhar o lado antes da batida. Qual e o jeito mais seguro de Adolfo engana-lo sem errar o alvo?",
     opcoes: [
-      "Fechar os olhos e chutar com toda força para qualquer lado",
-      "Manter a cabeça erguida para observar o goleiro até o último instante e bater firme no lado oposto",
+      "Fechar os olhos e chutar com toda forca para qualquer lado",
+      "Manter a cabeca erguida para observar o goleiro ate o ultimo instante e bater firme no lado oposto",
       "Parar completamente a corrida na frente da bola e dar um pulinho"
     ],
     correta: 1,
     direcaoGol: "direita",
-    explicacaoAcerto: "Categoria pura! Olhar o movimento do goleiro sem tirar o foco da bola permite deslocá-lo com segurança (e parar totalmente antes do chute é falta pela regra!).",
-    explicacaoErro: "O goleiro pegou! Parar totalmente antes de chutar é infração na regra do futebol, e fechar os olhos tira a precisão."
+    explicacaoAcerto: "Categoria pura! Olhar o movimento do goleiro sem tirar o foco da bola permite desloca-lo com seguranca (e parar totalmente antes do chute e falta pela regra!).",
+    explicacaoErro: "O goleiro pegou! Parar totalmente antes de chutar e infracao na regra do futebol, e fechar os olhos tira a precisao."
   },
   {
-    nivel: "Cobrança 7 • Decisão Final",
-    pergunta: "Última cobrança da final! Adolfo quer fazer um chute com efeito (curva) para tirar do alcance do goleiro. Como ele deve tocar na bola?",
+    nivel: "Cobranca 7 - Decisao Final",
+    pergunta: "Ultima cobranca da final! Adolfo quer fazer um chute com efeito (curva) para tirar do alcance do goleiro. Como ele deve tocar na bola?",
     opcoes: [
       "Bater bem no meio da bola com o calcanhar",
-      "Bater com a parte interna do pé um pouco na lateral da bola, fazendo o movimento de envolver",
-      "Bater por baixo da bola com a ponta do pé para ela quicar"
+      "Bater com a parte interna do pe um pouco na lateral da bola, fazendo o movimento de envolver",
+      "Bater por baixo da bola com a ponta do pe para ela quicar"
     ],
     correta: 1,
     direcaoGol: "esquerda",
-    explicacaoAcerto: "É CAMPEÃO! Ao tocar na lateral da bola com a parte interna do pé, ela gira no ar (efeito) e faz curva para longe do goleiro!",
-    explicacaoErro: "Por pouco! Para fazer a bola fazer curva no ar, é preciso bater na lateral dela com a parte interna do pé, gerando rotação."
+    explicacaoAcerto: "E CAMPEAO! Ao tocar na lateral da bola com a parte interna do pe, ela gira no ar (efeito) e faz curva para longe do goleiro!",
+    explicacaoErro: "Por pouco! Para fazer a bola fazer curva no ar, e preciso bater na lateral dela com a parte interna do pe, gerando rotacao."
   }
 ];
 
@@ -192,22 +192,22 @@ function carregarRodada() {
   desenharBolinhas();
 
   const desafio = desafiosDeChute[rodadaAtual];
-  textoRodada.textContent = "Cobrança " + (rodadaAtual + 1) + " de " + desafiosDeChute.length;
+  textoRodada.textContent = "Cobranca " + (rodadaAtual + 1) + " de " + desafiosDeChute.length;
   etiquetaDificuldade.textContent = desafio.nivel;
   perguntaTexto.textContent = desafio.pergunta;
 
   listaOpcoes.innerHTML = "";
 
-  desafio.opcoes.forEach(function(textoOpcao, indice) {
+  for (let i = 0; i < desafio.opcoes.length; i++) {
     const botao = document.createElement("button");
     botao.type = "button";
     botao.className = "botao-opcao";
-    botao.textContent = textoOpcao;
+    botao.textContent = desafio.opcoes[i];
     botao.addEventListener("click", function() {
-      verificarChute(indice, botao);
+      verificarChute(i, botao);
     });
     listaOpcoes.appendChild(botao);
-  });
+  }
 
   avisarAlturaPortal();
 }
@@ -221,12 +221,12 @@ function verificarChute(indiceEscolhido, botaoClicado) {
   const acertou = indiceEscolhido === desafio.correta;
   const todosBotoes = listaOpcoes.querySelectorAll(".botao-opcao");
 
-  todosBotoes.forEach(function(btn, idx) {
-    btn.disabled = true;
-    if (idx === desafio.correta) {
-      btn.classList.add("correta");
+  for (let i = 0; i < todosBotoes.length; i++) {
+    todosBotoes[i].disabled = true;
+    if (i === desafio.correta) {
+      todosBotoes[i].classList.add("correta");
     }
-  });
+  }
 
   historicoRodadas[rodadaAtual] = acertou;
 
@@ -234,7 +234,7 @@ function verificarChute(indiceEscolhido, botaoClicado) {
     golsMarcados++;
     atualizarPlacarTopo();
     caixaFeedback.className = "feedback acerto";
-    feedbackTitulo.textContent = "⚽ GOOOL DE ADOLFO!";
+    feedbackTitulo.textContent = "GOOOL DE ADOLFO!";
     feedbackExplicacao.textContent = desafio.explicacaoAcerto;
 
     if (desafio.direcaoGol === "esquerda") {
@@ -247,7 +247,7 @@ function verificarChute(indiceEscolhido, botaoClicado) {
   } else {
     botaoClicado.classList.add("errada");
     caixaFeedback.className = "feedback erro";
-    feedbackTitulo.textContent = "❌ Não entrou!";
+    feedbackTitulo.textContent = "Nao entrou!";
     feedbackExplicacao.textContent = desafio.explicacaoErro;
 
     if (rodadaAtual % 2 === 0) {
@@ -263,7 +263,7 @@ function verificarChute(indiceEscolhido, botaoClicado) {
   if (rodadaAtual === desafiosDeChute.length - 1) {
     botaoProximo.textContent = "Ver Resultado Final";
   } else {
-    botaoProximo.textContent = "Próxima Cobrança";
+    botaoProximo.textContent = "Proxima Cobranca";
   }
 
   caixaFeedback.hidden = false;
@@ -288,18 +288,16 @@ function finalizarJogo() {
   const venceu = golsMarcados >= 4;
   const tempoTotalMs = Date.now() - tempoInicio;
 
-  placarFinal.textContent = "Você marcou " + golsMarcados + " de " + total + " gols!";
+  placarFinal.textContent = "Voce marcou " + golsMarcados + " de " + total + " gols!";
 
   if (venceu) {
     emojiFinal.textContent = "🏆";
-    tituloFinal.textContent = "Adolfo virou o Herói do Jogo!";
-    mensagemFinal.textContent =
-      "Parabéns! Você acertou mais da metade das cobranças e mostrou que domina o posicionamento do corpo e do pé no chute.";
+    tituloFinal.textContent = "Adolfo virou o Heroi do Jogo!";
+    mensagemFinal.textContent = "Parabens! Voce acertou mais da metade das cobrancas e mostrou que domina o posicionamento do corpo e do pe no chute.";
   } else {
     emojiFinal.textContent = "👟";
-    tituloFinal.textContent = "Quase lá! Continue treinando!";
-    mensagemFinal.textContent =
-      "Você precisava de pelo menos 4 gols para vencer. Releia as dicas sobre o pé de apoio e o peito do pé e tente de novo!";
+    tituloFinal.textContent = "Quase la! Continue treinando!";
+    mensagemFinal.textContent = "Voce precisava de pelo menos 4 gols para vencer. Releia as dicas sobre o pe de apoio e o peito do pe e tente de novo!";
   }
 
   window.parent.postMessage(
